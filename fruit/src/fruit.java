@@ -23,7 +23,7 @@ class Cherry extends Fruit {
 public class fruit {
     public static void main(String[] args) {
 
-        // Calling show() of each class
+        
         Fruit f = new Fruit();
         Banana b = new Banana();
         Cherry c = new Cherry();
