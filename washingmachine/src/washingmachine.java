@@ -17,8 +17,8 @@ class washingmachine implements motor {
 class testmotor{
     public static void main(String[] args){
         motor m = new washingmachine();
-        System.out.println("Name : Satyam Pandey ");
-        System.out.println("Roll no : 24052597 ");
+        System.out.println("Name : Soham Basuli ");
+        System.out.println("Roll no : 2405460 ");
         System.out.println();
 
         System.out.println("capacity of motor is : "+m.capacity);
